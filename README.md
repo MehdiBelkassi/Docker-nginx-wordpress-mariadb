@@ -1,7 +1,3 @@
-*This project has been created as part of the 42 curriculum by mbelkass.*
-
-# Inception
-
 ## Description
 
 **Inception** is a system administration project of the 42 curriculum. The goal is to build a small, complete web infrastructure with **Docker** and **Docker Compose**, inside a virtual machine, following strict rules: every service is built from our own Dockerfile, runs in its own container, and nothing is pulled ready-made from Docker Hub (except the Debian base image).
